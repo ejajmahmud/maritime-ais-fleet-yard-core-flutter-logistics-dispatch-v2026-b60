@@ -1,0 +1,15 @@
+name: maritime_ais_fleet_yard_core_flutter_logistics_dispatch_v2026_b60
+description: Maritime Vessel AIS Port Fleet & Yard Automation Controller powered by Dart 3.4 / Flutter Web Multi-Terminal Logistics Dispatch Portal
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
